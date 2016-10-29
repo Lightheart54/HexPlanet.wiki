@@ -11,4 +11,5 @@ HexPlanet contains several interacting, but independent, subsystems.
 * Local Weather Simulation
 
 ##General Progress
-I will be maintaining a project log as I work through this project to help me keep track of thoughts and what I was working on as I'm only planning on working on this Friday and Saturday afternoons on most weeks. The log will be maintained as part of this wiki and can be found here:[Project Log](https://github.com/Lightheart54/HexPlanet/wiki/Project-Log-Top-Page)
+I will be maintaining a project log as I work through this project to help me keep track of thoughts and what I was working on as I'm only planning on working on this Friday and Saturday afternoons on most weeks. The log will be maintained as part of this wiki and can be found here:
+[Project Log](https://github.com/Lightheart54/HexPlanet/wiki/Project-Log-Top-Page)
