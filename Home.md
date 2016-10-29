@@ -1,0 +1,11 @@
+#HexPlanet
+HexPlanet is a tool for simulating a Earth-like planet. 
+##Project Goals
+My general goals in creating this project is to develop a tool I can use to create worlds for my roleplaying groups to inhabit. That said, I also am using the project to explore several new things. In general I would like to try my hand at creating several different simulations and also tie those simulations together as one large system.
+##SubSystems
+HexPlanet contains several interacting, but independent, subsystems.
+
+* LithoSphere Simulation
+* Local Terrain Modeling
+* Global Weather Simulation
+* Local Weather Simulation
